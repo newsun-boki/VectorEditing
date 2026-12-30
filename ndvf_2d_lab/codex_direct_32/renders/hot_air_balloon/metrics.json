@@ -1,0 +1,18 @@
+{
+  "id": "hot_air_balloon",
+  "anchor_psnr_9": 16.628,
+  "center_psnr": 20.098,
+  "per_cell_psnr": [
+    14.23,
+    14.9,
+    14.94,
+    19.99,
+    20.1,
+    20.96,
+    14.28,
+    15.46,
+    14.8
+  ],
+  "mean_shapes": 28.0,
+  "horiz_21_peak_to_mean_jump": 1.44
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rocket_sky",
+  "anchor_psnr_9": 12.688,
+  "center_psnr": 16.726,
+  "per_cell_psnr": [
+    9.31,
+    9.59,
+    10.04,
+    16.68,
+    16.73,
+    15.5,
+    14.31,
+    12.3,
+    9.74
+  ],
+  "mean_shapes": 46.3,
+  "horiz_21_peak_to_mean_jump": 1.3
+}

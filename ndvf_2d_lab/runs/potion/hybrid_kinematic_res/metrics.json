@@ -1,0 +1,16 @@
+{
+  "case": "potion",
+  "n_anchors": 16,
+  "n_scaffold_layers": 22,
+  "n_residual_primitives": 64,
+  "macro_only_all_obs_psnr": 22.427,
+  "hybrid_all_obs_psnr": 27.736,
+  "residual_gain_db": 5.31,
+  "coarse9_psnr": 27.962,
+  "refined_gaps_psnr": 27.445,
+  "all_obs_iou": 0.9341,
+  "mean_ghost_area_ratio": 0.00491,
+  "mean_active_paths": 55.6,
+  "horiz_21_peak_to_mean_jump": 2.721,
+  "train_seconds": 107.31
+}

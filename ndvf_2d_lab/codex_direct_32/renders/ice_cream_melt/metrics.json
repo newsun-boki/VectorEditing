@@ -1,0 +1,18 @@
+{
+  "id": "ice_cream_melt",
+  "anchor_psnr_9": 22.023,
+  "center_psnr": 24.067,
+  "per_cell_psnr": [
+    21.71,
+    22.3,
+    21.37,
+    22.87,
+    24.07,
+    22.72,
+    22.07,
+    20.95,
+    20.15
+  ],
+  "mean_shapes": 28.7,
+  "horiz_21_peak_to_mean_jump": 1.73
+}

@@ -1,0 +1,16 @@
+{
+  "case": "cottage",
+  "n_anchors": 17,
+  "n_scaffold_layers": 25,
+  "n_residual_primitives": 64,
+  "macro_only_all_obs_psnr": 18.095,
+  "hybrid_all_obs_psnr": 22.34,
+  "residual_gain_db": 4.25,
+  "coarse9_psnr": 22.75,
+  "refined_gaps_psnr": 21.879,
+  "all_obs_iou": 0.9758,
+  "mean_ghost_area_ratio": 0.00249,
+  "mean_active_paths": 67.8,
+  "horiz_21_peak_to_mean_jump": 1.703,
+  "train_seconds": 128.05
+}

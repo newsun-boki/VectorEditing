@@ -1,0 +1,23 @@
+{
+  "case": "tree_wilt",
+  "version": "hybrid_v2",
+  "sup_source": "grid9",
+  "n_anchors": 9,
+  "n_scaffold_layers": 21,
+  "n_residual_primitives": 160,
+  "band_counts": {
+    "bg": 0,
+    "mid": 15,
+    "fg": 145
+  },
+  "macro_only_all_obs_psnr": 22.006,
+  "hybrid_all_obs_psnr": 26.005,
+  "residual_gain_db": 4.0,
+  "coarse9_psnr": 26.005,
+  "refined_gaps_psnr": null,
+  "all_obs_iou": 0.96,
+  "mean_ghost_area_ratio": 0.0004,
+  "mean_active_paths": 107.9,
+  "horiz_21_peak_to_mean_jump": 1.61,
+  "train_seconds": 445.2
+}

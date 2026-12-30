@@ -1,0 +1,18 @@
+{
+  "id": "aquarium",
+  "anchor_psnr_9": 14.703,
+  "center_psnr": 17.006,
+  "per_cell_psnr": [
+    16.65,
+    18.09,
+    17.52,
+    15.08,
+    17.01,
+    15.45,
+    8.89,
+    11.05,
+    12.59
+  ],
+  "mean_shapes": 39.0,
+  "horiz_21_peak_to_mean_jump": 1.04
+}

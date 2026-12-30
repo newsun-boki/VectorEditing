@@ -1,0 +1,18 @@
+{
+  "id": "potion",
+  "anchor_psnr_9": 19.269,
+  "center_psnr": 20.038,
+  "per_cell_psnr": [
+    18.05,
+    20.16,
+    19.22,
+    20.03,
+    20.04,
+    20.21,
+    20.75,
+    18.55,
+    16.41
+  ],
+  "mean_shapes": 27.3,
+  "horiz_21_peak_to_mean_jump": 1.12
+}

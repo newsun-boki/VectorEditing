@@ -1,0 +1,15 @@
+{
+  "case": "cottage",
+  "n_anchors_before": 9,
+  "n_anchors_after": 17,
+  "coarse9_psnr_before": 24.279,
+  "coarse9_psnr_after": 23.367,
+  "refined_gaps_psnr_before": 18.263,
+  "refined_gaps_psnr_after": 22.697,
+  "refined_gaps_gain_db": 4.43,
+  "refined_gaps_iou_before": 0.9746,
+  "refined_gaps_iou_after": 0.978,
+  "mean_ghost_area_ratio": 0.0071,
+  "mean_active_paths": 161.0,
+  "train_seconds": 177.15
+}

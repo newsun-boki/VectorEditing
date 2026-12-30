@@ -1,0 +1,17 @@
+{
+  "case": "hot_air_balloon",
+  "sup_source": "grid9",
+  "n_anchors": 9,
+  "n_scaffold_layers": 10,
+  "n_residual_primitives": 64,
+  "macro_only_all_obs_psnr": 15.268,
+  "hybrid_all_obs_psnr": 23.547,
+  "residual_gain_db": 8.28,
+  "coarse9_psnr": 23.547,
+  "refined_gaps_psnr": null,
+  "all_obs_iou": 0.9852,
+  "mean_ghost_area_ratio": 0.0034,
+  "mean_active_paths": 51.8,
+  "horiz_21_peak_to_mean_jump": 1.585,
+  "train_seconds": 76.67
+}

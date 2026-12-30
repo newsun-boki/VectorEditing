@@ -1,0 +1,76 @@
+{
+  "mean": {
+    "cdx_psnr": 17.807,
+    "bu_psnr": 26.798,
+    "v1_psnr": 24.69,
+    "v1_ghost": 0.501,
+    "v1_paths": 54.25,
+    "v1_jump": 1.926,
+    "v2_psnr": 26.341,
+    "v2_ghost": 0.278,
+    "v2_paths": 100.8,
+    "v2_jump": 1.803
+  },
+  "cases": [
+    {
+      "id": "balloon_deflate",
+      "zh": "气球漏气皱缩",
+      "en": "Deflating Balloon",
+      "cdx_psnr": 19.333,
+      "bu_psnr": 28.70503565601917,
+      "v1_psnr": 27.241,
+      "v1_ghost": 1.002,
+      "v1_paths": 38.7,
+      "v1_jump": 1.69,
+      "v2_psnr": 28.194,
+      "v2_ghost": 0.54,
+      "v2_paths": 81.2,
+      "v2_jump": 1.851
+    },
+    {
+      "id": "tree_wilt",
+      "zh": "树木四季枯萎",
+      "en": "Wilting Tree",
+      "cdx_psnr": 16.055,
+      "bu_psnr": 24.48440137575475,
+      "v1_psnr": 21.443,
+      "v1_ghost": 0.262,
+      "v1_paths": 54.9,
+      "v1_jump": 1.59,
+      "v2_psnr": 23.772,
+      "v2_ghost": 0.08,
+      "v2_paths": 105.3,
+      "v2_jump": 1.597
+    },
+    {
+      "id": "potion",
+      "zh": "魔法药水",
+      "en": "Magic Potion",
+      "cdx_psnr": 19.269,
+      "bu_psnr": 29.724581250240014,
+      "v1_psnr": 27.736,
+      "v1_ghost": 0.49100000000000005,
+      "v1_paths": 55.6,
+      "v1_jump": 2.721,
+      "v2_psnr": 29.139,
+      "v2_ghost": 0.27,
+      "v2_paths": 103.9,
+      "v2_jump": 2.152
+    },
+    {
+      "id": "cottage",
+      "zh": "山丘小屋",
+      "en": "Hillside Cottage",
+      "cdx_psnr": 16.57,
+      "bu_psnr": 24.278816503259268,
+      "v1_psnr": 22.34,
+      "v1_ghost": 0.249,
+      "v1_paths": 67.8,
+      "v1_jump": 1.703,
+      "v2_psnr": 24.259,
+      "v2_ghost": 0.22,
+      "v2_paths": 112.8,
+      "v2_jump": 1.612
+    }
+  ]
+}

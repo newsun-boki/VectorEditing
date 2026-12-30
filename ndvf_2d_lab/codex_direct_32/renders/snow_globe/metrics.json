@@ -1,0 +1,18 @@
+{
+  "id": "snow_globe",
+  "anchor_psnr_9": 18.002,
+  "center_psnr": 19.708,
+  "per_cell_psnr": [
+    21.27,
+    21.07,
+    17.25,
+    18.72,
+    19.71,
+    18.42,
+    17.17,
+    13.85,
+    14.56
+  ],
+  "mean_shapes": 51.3,
+  "horiz_21_peak_to_mean_jump": 1.89
+}

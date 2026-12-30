@@ -1,0 +1,18 @@
+{
+  "id": "magic_book",
+  "anchor_psnr_9": 16.47,
+  "center_psnr": 16.725,
+  "per_cell_psnr": [
+    14.87,
+    17.26,
+    18.43,
+    16.93,
+    16.73,
+    17.36,
+    14.95,
+    15.07,
+    16.63
+  ],
+  "mean_shapes": 33.7,
+  "horiz_21_peak_to_mean_jump": 2.84
+}

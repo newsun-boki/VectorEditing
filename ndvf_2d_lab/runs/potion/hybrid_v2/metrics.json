@@ -1,0 +1,23 @@
+{
+  "case": "potion",
+  "version": "hybrid_v2",
+  "sup_source": "agent_refined",
+  "n_anchors": 16,
+  "n_scaffold_layers": 22,
+  "n_residual_primitives": 160,
+  "band_counts": {
+    "bg": 0,
+    "mid": 43,
+    "fg": 117
+  },
+  "macro_only_all_obs_psnr": 23.487,
+  "hybrid_all_obs_psnr": 29.139,
+  "residual_gain_db": 5.65,
+  "coarse9_psnr": 29.678,
+  "refined_gaps_psnr": 28.447,
+  "all_obs_iou": 0.949,
+  "mean_ghost_area_ratio": 0.0027,
+  "mean_active_paths": 103.9,
+  "horiz_21_peak_to_mean_jump": 2.152,
+  "train_seconds": 401.52
+}

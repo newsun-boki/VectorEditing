@@ -1,0 +1,18 @@
+{
+  "id": "balloon_deflate",
+  "anchor_psnr_9": 19.333,
+  "center_psnr": 16.107,
+  "per_cell_psnr": [
+    14.92,
+    18.58,
+    24.63,
+    18.31,
+    16.11,
+    23.62,
+    17.41,
+    17.73,
+    22.7
+  ],
+  "mean_shapes": 12.3,
+  "horiz_21_peak_to_mean_jump": 3.47
+}

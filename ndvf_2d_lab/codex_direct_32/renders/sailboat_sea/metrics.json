@@ -1,0 +1,18 @@
+{
+  "id": "sailboat_sea",
+  "anchor_psnr_9": 16.35,
+  "center_psnr": 19.25,
+  "per_cell_psnr": [
+    18.16,
+    19.52,
+    17.25,
+    18.19,
+    19.25,
+    17.91,
+    11.96,
+    13.41,
+    11.51
+  ],
+  "mean_shapes": 33.7,
+  "horiz_21_peak_to_mean_jump": 1.04
+}

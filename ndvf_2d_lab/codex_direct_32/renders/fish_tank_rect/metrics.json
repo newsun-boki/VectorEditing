@@ -1,0 +1,18 @@
+{
+  "id": "fish_tank_rect",
+  "anchor_psnr_9": 18.522,
+  "center_psnr": 18.258,
+  "per_cell_psnr": [
+    19.27,
+    20.02,
+    17.01,
+    18.41,
+    18.26,
+    17.5,
+    20.16,
+    19.21,
+    16.85
+  ],
+  "mean_shapes": 43.7,
+  "horiz_21_peak_to_mean_jump": 1.02
+}

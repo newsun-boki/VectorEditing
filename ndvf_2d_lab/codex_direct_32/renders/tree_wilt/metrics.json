@@ -1,0 +1,18 @@
+{
+  "id": "tree_wilt",
+  "anchor_psnr_9": 16.055,
+  "center_psnr": 18.884,
+  "per_cell_psnr": [
+    13.74,
+    16.74,
+    18.36,
+    17.46,
+    18.88,
+    18.57,
+    15.75,
+    14.01,
+    10.97
+  ],
+  "mean_shapes": 41.7,
+  "horiz_21_peak_to_mean_jump": 4.8
+}

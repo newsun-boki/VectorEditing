@@ -1,0 +1,17 @@
+{
+  "case": "lighthouse",
+  "sup_source": "grid9",
+  "n_anchors": 9,
+  "n_scaffold_layers": 17,
+  "n_residual_primitives": 64,
+  "macro_only_all_obs_psnr": 18.663,
+  "hybrid_all_obs_psnr": 23.518,
+  "residual_gain_db": 4.86,
+  "coarse9_psnr": 23.518,
+  "refined_gaps_psnr": null,
+  "all_obs_iou": 0.9797,
+  "mean_ghost_area_ratio": 0.0021,
+  "mean_active_paths": 58.7,
+  "horiz_21_peak_to_mean_jump": 1.74,
+  "train_seconds": 105.42
+}

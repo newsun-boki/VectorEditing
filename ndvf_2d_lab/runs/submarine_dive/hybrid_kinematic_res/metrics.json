@@ -1,0 +1,17 @@
+{
+  "case": "submarine_dive",
+  "sup_source": "grid9",
+  "n_anchors": 9,
+  "n_scaffold_layers": 9,
+  "n_residual_primitives": 62,
+  "macro_only_all_obs_psnr": 13.3,
+  "hybrid_all_obs_psnr": 21.934,
+  "residual_gain_db": 8.63,
+  "coarse9_psnr": 21.934,
+  "refined_gaps_psnr": null,
+  "all_obs_iou": 0.9843,
+  "mean_ghost_area_ratio": 0.00278,
+  "mean_active_paths": 50.4,
+  "horiz_21_peak_to_mean_jump": 2.225,
+  "train_seconds": 74.97
+}

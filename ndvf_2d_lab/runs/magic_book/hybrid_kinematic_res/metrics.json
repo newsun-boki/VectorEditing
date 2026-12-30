@@ -1,0 +1,17 @@
+{
+  "case": "magic_book",
+  "sup_source": "grid9",
+  "n_anchors": 9,
+  "n_scaffold_layers": 8,
+  "n_residual_primitives": 64,
+  "macro_only_all_obs_psnr": 16.486,
+  "hybrid_all_obs_psnr": 25.857,
+  "residual_gain_db": 9.37,
+  "coarse9_psnr": 25.857,
+  "refined_gaps_psnr": null,
+  "all_obs_iou": 0.8304,
+  "mean_ghost_area_ratio": 0.01331,
+  "mean_active_paths": 48.0,
+  "horiz_21_peak_to_mean_jump": 1.841,
+  "train_seconds": 53.78
+}

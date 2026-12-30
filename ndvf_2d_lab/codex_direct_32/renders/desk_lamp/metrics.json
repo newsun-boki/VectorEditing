@@ -1,0 +1,18 @@
+{
+  "id": "desk_lamp",
+  "anchor_psnr_9": 21.485,
+  "center_psnr": 24.049,
+  "per_cell_psnr": [
+    21.34,
+    20.87,
+    18.65,
+    25.09,
+    24.05,
+    22.71,
+    19.97,
+    23.91,
+    16.77
+  ],
+  "mean_shapes": 26.0,
+  "horiz_21_peak_to_mean_jump": 1.27
+}

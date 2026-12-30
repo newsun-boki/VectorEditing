@@ -1,0 +1,18 @@
+{
+  "id": "candle_wax",
+  "anchor_psnr_9": 24.456,
+  "center_psnr": 26.824,
+  "per_cell_psnr": [
+    26.69,
+    27.48,
+    24.86,
+    23.48,
+    26.82,
+    22.77,
+    23.24,
+    22.43,
+    22.33
+  ],
+  "mean_shapes": 13.7,
+  "horiz_21_peak_to_mean_jump": 1.08
+}

@@ -1,0 +1,71 @@
+"""Sandbox-only rasterizer & 5x5 Flow-SDF prior cacher for the 2 original expanded cases (balloon_deflate & tree_wilt)."""
+import argparse
+import sys
+import time
+from pathlib import Path
+import cv2 as cv
+import numpy as np
+
+sys.path.insert(0, '/Users/wuzhu/Documents/ChatGPT/Vector_Editing/ndvf_2d_lab')
+from codex_20_specs import rasterize_svg_to_rgb
+from orig2_specs import ORIG_2_CASES
+from prior_2d import synthesize_prior_lattice
+
+ROOT = Path('/Users/wuzhu/Documents/ChatGPT/Vector_Editing/ndvf_2d_lab/data')
+GT_COORDS_9 = np.array([[c * 0.5, r * 0.5] for r in range(3) for c in range(3)], dtype=np.float32)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--stage', required=True, choices=['ref', 'grid'])
+    args = ap.parse_args()
+    t0 = time.monotonic()
+
+    if args.stage == 'ref':
+        imgs = []
+        for spec in ORIG_2_CASES:
+            cid = spec['id']
+            sp = ROOT / cid / 'codex_svgs' / 'cell_1_1.svg'
+            gt_dir = ROOT / cid / 'gt_3x3'
+            gt_dir.mkdir(parents=True, exist_ok=True)
+            im = rasterize_svg_to_rgb(sp, size=320, medallion=bool(spec['medallion']))
+            cv.imwrite(str(gt_dir / 'cell_1_1.png'), cv.cvtColor(im, cv.COLOR_RGB2BGR))
+            imgs.append(im)
+            print(f'  [ORIG2 RASTER REF] {cid:16s} OK', flush=True)
+        out = ROOT.parent / 'orig2_refs_preview.png'
+        cv.imwrite(str(out), cv.cvtColor(np.hstack(imgs), cv.COLOR_RGB2BGR))
+        print(f'Saved {out} ({time.monotonic()-t0:.1f}s)')
+    else:
+        grids = []
+        for spec in ORIG_2_CASES:
+            cid = spec['id']
+            cdir = ROOT / cid
+            svg_dir = cdir / 'codex_svgs'
+            gt_dir = cdir / 'gt_3x3'
+            gt_dir.mkdir(parents=True, exist_ok=True)
+            med = bool(spec['medallion'])
+            gt_rgbs = []
+            for r in range(3):
+                for c in range(3):
+                    im = rasterize_svg_to_rgb(svg_dir / f'cell_{r}_{c}.svg', size=320, medallion=med)
+                    cv.imwrite(str(gt_dir / f'cell_{r}_{c}.png'), cv.cvtColor(im, cv.COLOR_RGB2BGR))
+                    gt_rgbs.append(im)
+            grid_img = np.vstack([np.hstack(gt_rgbs[r * 3:(r + 1) * 3]) for r in range(3)])
+            cv.imwrite(str(cdir / 'aligned_3x3.png'), cv.cvtColor(grid_img, cv.COLOR_RGB2BGR))
+            grids.append(cv.resize(grid_img, (480, 480), interpolation=cv.INTER_AREA))
+
+            cache_dir = cdir / 'cache_grid9'
+            cache_dir.mkdir(exist_ok=True)
+            lat, unc, comm, warp, _ = synthesize_prior_lattice(GT_COORDS_9, gt_rgbs, grid_n=5)
+            prior_5x5 = np.stack([np.stack(row, axis=0) for row in lat], axis=0)
+            np.savez_compressed(cache_dir / 'prior_5x5.npz', prior=prior_5x5, unc=unc, comm=comm, warp=warp)
+            p5_img = np.vstack([np.hstack([prior_5x5[iy, ix] for ix in range(5)]) for iy in range(5)])
+            cv.imwrite(str(cache_dir / 'prior_5x5.png'), cv.cvtColor(p5_img, cv.COLOR_RGB2BGR))
+            print(f'  [ORIG2 PREP 3x3 + 5x5 PRIOR] {cid:16s} OK ({time.monotonic()-t0:.1f}s)', flush=True)
+        out = ROOT.parent / 'orig2_grids_preview.png'
+        cv.imwrite(str(out), cv.cvtColor(np.hstack(grids), cv.COLOR_RGB2BGR))
+        print(f'Saved {out}')
+
+
+if __name__ == '__main__':
+    main()

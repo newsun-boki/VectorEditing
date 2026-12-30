@@ -1,0 +1,17 @@
+{
+  "case": "fish_tank_rect",
+  "sup_source": "grid9",
+  "n_anchors": 9,
+  "n_scaffold_layers": 9,
+  "n_residual_primitives": 62,
+  "macro_only_all_obs_psnr": 15.55,
+  "hybrid_all_obs_psnr": 24.814,
+  "residual_gain_db": 9.26,
+  "coarse9_psnr": 24.814,
+  "refined_gaps_psnr": null,
+  "all_obs_iou": 0.9975,
+  "mean_ghost_area_ratio": 0.00164,
+  "mean_active_paths": 50.8,
+  "horiz_21_peak_to_mean_jump": 1.939,
+  "train_seconds": 79.26
+}

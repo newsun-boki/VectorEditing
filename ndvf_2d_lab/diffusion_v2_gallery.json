@@ -1,0 +1,84 @@
+{
+  "balloon_deflate": {
+    "case": "balloon_deflate",
+    "name": "气球漏气皱缩",
+    "version": "Hybrid v2",
+    "anchors": 9,
+    "source_sha256": "2af9556810b6d68f2c31d499f584e7ed6a40bd8eccd853fd44047cd698e88988",
+    "aligned_sha256": "28711fa7863edd50f02d8dcb35f255ed828491aaef982e1aba8687f1682169f9",
+    "models_sha256": {
+      "hybrid_v2": "1a39d8e638cc6dd15f6e8e3b0414e08b9ad136ce7db5fb8241bacedc032ae7ad",
+      "additive_only_grid9": "a5755fc8113848a1643884864b5acb5c290929f555a071848b201ba3c9d18278"
+    },
+    "hybrid": {
+      "mean_db": 28.638,
+      "per_cell_db": [
+        32.468,
+        27.415,
+        32.517,
+        30.289,
+        26.273,
+        31.315,
+        25.127,
+        26.063,
+        26.277
+      ]
+    },
+    "bottom": {
+      "mean_db": 28.219,
+      "per_cell_db": [
+        25.776,
+        30.204,
+        28.692,
+        28.584,
+        28.358,
+        30.802,
+        26.692,
+        27.624,
+        27.242
+      ]
+    },
+    "direct_verified": false
+  },
+  "tree_wilt": {
+    "case": "tree_wilt",
+    "name": "树木四季枯萎",
+    "version": "Hybrid v2",
+    "anchors": 9,
+    "source_sha256": "ffc632332b173ed4cdc968d05370fdc6750a80258136622828cafdbf93536855",
+    "aligned_sha256": "70019c57062aa87e9166fb25b2b780d2bc4e9be4bc05031066c208a02028bbbc",
+    "models_sha256": {
+      "hybrid_v2": "9caea060d802f7375e0ea4779350acd0fce3a071eab41a267af67d69dfc76c4d",
+      "additive_only_grid9": "ab4e7622ca8e66a929e3581eba0f48f9fa60069c94df6e7465b34865549c1f35"
+    },
+    "hybrid": {
+      "mean_db": 26.005,
+      "per_cell_db": [
+        30.992,
+        24.746,
+        28.221,
+        30.859,
+        26.447,
+        27.78,
+        23.337,
+        21.121,
+        20.546
+      ]
+    },
+    "bottom": {
+      "mean_db": 23.849,
+      "per_cell_db": [
+        26.984,
+        23.124,
+        23.899,
+        27.401,
+        24.269,
+        24.247,
+        23.4,
+        21.246,
+        20.066
+      ]
+    },
+    "direct_verified": false
+  }
+}

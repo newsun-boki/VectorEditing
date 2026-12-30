@@ -1,0 +1,18 @@
+{
+  "id": "ufo_abduction",
+  "anchor_psnr_9": 18.756,
+  "center_psnr": 18.893,
+  "per_cell_psnr": [
+    15.88,
+    20.46,
+    17.44,
+    18.97,
+    18.89,
+    19.1,
+    16.93,
+    20.44,
+    20.69
+  ],
+  "mean_shapes": 34.7,
+  "horiz_21_peak_to_mean_jump": 1.41
+}

@@ -1,0 +1,18 @@
+{
+  "id": "sunflower_grow",
+  "anchor_psnr_9": 19.518,
+  "center_psnr": 20.268,
+  "per_cell_psnr": [
+    23.7,
+    20.75,
+    18.36,
+    21.24,
+    20.27,
+    18.92,
+    9.88,
+    22.19,
+    20.37
+  ],
+  "mean_shapes": 37.0,
+  "horiz_21_peak_to_mean_jump": 1.94
+}

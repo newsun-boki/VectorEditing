@@ -1,0 +1,18 @@
+{
+  "id": "campfire",
+  "anchor_psnr_9": 15.218,
+  "center_psnr": 11.737,
+  "per_cell_psnr": [
+    16.88,
+    16.58,
+    16.04,
+    11.5,
+    11.74,
+    11.77,
+    16.81,
+    17.93,
+    17.72
+  ],
+  "mean_shapes": 48.7,
+  "horiz_21_peak_to_mean_jump": 12.88
+}

@@ -1,0 +1,17 @@
+{
+  "case": "sailboat_sea",
+  "sup_source": "grid9",
+  "n_anchors": 9,
+  "n_scaffold_layers": 9,
+  "n_residual_primitives": 64,
+  "macro_only_all_obs_psnr": 16.027,
+  "hybrid_all_obs_psnr": 21.961,
+  "residual_gain_db": 5.93,
+  "coarse9_psnr": 21.961,
+  "refined_gaps_psnr": null,
+  "all_obs_iou": 0.9503,
+  "mean_ghost_area_ratio": 0.00196,
+  "mean_active_paths": 47.8,
+  "horiz_21_peak_to_mean_jump": 1.748,
+  "train_seconds": 78.03
+}

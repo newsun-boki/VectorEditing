@@ -1,0 +1,18 @@
+{
+  "id": "coffee_mug",
+  "anchor_psnr_9": 19.036,
+  "center_psnr": 19.286,
+  "per_cell_psnr": [
+    19.91,
+    19.83,
+    20.67,
+    19.56,
+    19.29,
+    19.76,
+    18.02,
+    17.14,
+    17.16
+  ],
+  "mean_shapes": 17.7,
+  "horiz_21_peak_to_mean_jump": 1.05
+}

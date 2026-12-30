@@ -1,0 +1,18 @@
+{
+  "id": "submarine_dive",
+  "anchor_psnr_9": 12.417,
+  "center_psnr": 10.817,
+  "per_cell_psnr": [
+    11.62,
+    18.19,
+    12.91,
+    9.73,
+    10.82,
+    10.09,
+    11.13,
+    15.87,
+    11.39
+  ],
+  "mean_shapes": 35.0,
+  "horiz_21_peak_to_mean_jump": 1.41
+}

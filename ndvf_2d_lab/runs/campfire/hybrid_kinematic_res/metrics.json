@@ -1,0 +1,17 @@
+{
+  "case": "campfire",
+  "sup_source": "grid9",
+  "n_anchors": 9,
+  "n_scaffold_layers": 20,
+  "n_residual_primitives": 62,
+  "macro_only_all_obs_psnr": 19.603,
+  "hybrid_all_obs_psnr": 23.606,
+  "residual_gain_db": 4.0,
+  "coarse9_psnr": 23.606,
+  "refined_gaps_psnr": null,
+  "all_obs_iou": 0.9814,
+  "mean_ghost_area_ratio": 0.00124,
+  "mean_active_paths": 59.5,
+  "horiz_21_peak_to_mean_jump": 1.587,
+  "train_seconds": 99.31
+}

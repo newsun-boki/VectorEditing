@@ -1,0 +1,18 @@
+{
+  "id": "teapot_pour",
+  "anchor_psnr_9": 18.755,
+  "center_psnr": 18.813,
+  "per_cell_psnr": [
+    19.16,
+    17.46,
+    18.51,
+    20.68,
+    18.81,
+    19.21,
+    19.66,
+    17.99,
+    17.31
+  ],
+  "mean_shapes": 24.3,
+  "horiz_21_peak_to_mean_jump": 1.22
+}

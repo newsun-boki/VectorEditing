@@ -1,0 +1,18 @@
+{
+  "id": "battery_charge",
+  "anchor_psnr_9": 17.579,
+  "center_psnr": 19.841,
+  "per_cell_psnr": [
+    18.09,
+    18.03,
+    16.71,
+    15.56,
+    19.84,
+    17.01,
+    17.47,
+    17.99,
+    17.51
+  ],
+  "mean_shapes": 38.0,
+  "horiz_21_peak_to_mean_jump": 1.12
+}

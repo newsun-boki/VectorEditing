@@ -1,0 +1,18 @@
+{
+  "id": "thermometer",
+  "anchor_psnr_9": 23.217,
+  "center_psnr": 29.413,
+  "per_cell_psnr": [
+    21.99,
+    24.09,
+    21.29,
+    24.25,
+    29.41,
+    22.24,
+    21.66,
+    23.56,
+    20.46
+  ],
+  "mean_shapes": 42.0,
+  "horiz_21_peak_to_mean_jump": 2.23
+}

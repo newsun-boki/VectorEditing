@@ -1,0 +1,25 @@
+{
+  "case": "balloon_deflate",
+  "version": "hybrid_v2",
+  "sup_source": "grid9",
+  "n_anchors": 9,
+  "n_scaffold_layers": 9,
+  "n_residual_primitives": 154,
+  "band_counts": {
+    "bg": 0,
+    "mid": 6,
+    "fg": 148
+  },
+  "macro_only_all_obs_psnr": 25.724,
+  "hybrid_all_obs_psnr": 28.638,
+  "residual_gain_db": 2.91,
+  "coarse9_psnr": 28.638,
+  "refined_gaps_psnr": null,
+  "all_obs_iou": 0.9484,
+  "mean_ghost_area_ratio": 0.0018,
+  "mean_active_paths": 73.6,
+  "horiz_21_peak_to_mean_jump": 1.985,
+  "train_seconds": 239.72,
+  "verified_checkpoint_sha256": "1a39d8e638cc6dd15f6e8e3b0414e08b9ad136ce7db5fb8241bacedc032ae7ad",
+  "verified_anchor_sha256": "28711fa7863edd50f02d8dcb35f255ed828491aaef982e1aba8687f1682169f9"
+}

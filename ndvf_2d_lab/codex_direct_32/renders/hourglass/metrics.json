@@ -1,0 +1,18 @@
+{
+  "id": "hourglass",
+  "anchor_psnr_9": 17.794,
+  "center_psnr": 18.323,
+  "per_cell_psnr": [
+    17.6,
+    18.35,
+    18.07,
+    17.71,
+    18.32,
+    17.93,
+    17.26,
+    17.51,
+    17.39
+  ],
+  "mean_shapes": 27.0,
+  "horiz_21_peak_to_mean_jump": 1.17
+}

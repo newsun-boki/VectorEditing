@@ -1,0 +1,23 @@
+{
+  "case": "cottage",
+  "version": "hybrid_v2",
+  "sup_source": "agent_refined",
+  "n_anchors": 17,
+  "n_scaffold_layers": 25,
+  "n_residual_primitives": 160,
+  "band_counts": {
+    "bg": 6,
+    "mid": 73,
+    "fg": 81
+  },
+  "macro_only_all_obs_psnr": 19.963,
+  "hybrid_all_obs_psnr": 24.259,
+  "residual_gain_db": 4.3,
+  "coarse9_psnr": 24.323,
+  "refined_gaps_psnr": 24.188,
+  "all_obs_iou": 0.9669,
+  "mean_ghost_area_ratio": 0.0022,
+  "mean_active_paths": 112.8,
+  "horiz_21_peak_to_mean_jump": 1.612,
+  "train_seconds": 374.15
+}

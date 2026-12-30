@@ -1,0 +1,18 @@
+{
+  "id": "wine_glass",
+  "anchor_psnr_9": 24.503,
+  "center_psnr": 30.208,
+  "per_cell_psnr": [
+    26.25,
+    29.89,
+    24.07,
+    25.56,
+    30.21,
+    24.7,
+    20.17,
+    22.37,
+    17.31
+  ],
+  "mean_shapes": 22.0,
+  "horiz_21_peak_to_mean_jump": 1.11
+}

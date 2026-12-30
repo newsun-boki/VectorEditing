@@ -1,0 +1,17 @@
+{
+  "case": "cactus_bloom",
+  "sup_source": "grid9",
+  "n_anchors": 9,
+  "n_scaffold_layers": 9,
+  "n_residual_primitives": 60,
+  "macro_only_all_obs_psnr": 19.14,
+  "hybrid_all_obs_psnr": 25.03,
+  "residual_gain_db": 5.89,
+  "coarse9_psnr": 25.03,
+  "refined_gaps_psnr": null,
+  "all_obs_iou": 0.9859,
+  "mean_ghost_area_ratio": 0.00119,
+  "mean_active_paths": 46.4,
+  "horiz_21_peak_to_mean_jump": 1.652,
+  "train_seconds": 78.73
+}

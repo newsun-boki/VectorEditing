@@ -1,0 +1,18 @@
+{
+  "id": "lighthouse",
+  "anchor_psnr_9": 15.08,
+  "center_psnr": 18.33,
+  "per_cell_psnr": [
+    13.47,
+    15.78,
+    16.41,
+    13.47,
+    18.33,
+    15.97,
+    13.74,
+    14.38,
+    14.16
+  ],
+  "mean_shapes": 42.7,
+  "horiz_21_peak_to_mean_jump": 2.69
+}

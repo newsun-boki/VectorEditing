@@ -1,0 +1,18 @@
+{
+  "id": "traffic_light",
+  "anchor_psnr_9": 17.156,
+  "center_psnr": 22.112,
+  "per_cell_psnr": [
+    20.29,
+    18.96,
+    18.89,
+    20.4,
+    22.11,
+    24.14,
+    9.7,
+    9.61,
+    10.31
+  ],
+  "mean_shapes": 58.0,
+  "horiz_21_peak_to_mean_jump": 6.64
+}

@@ -1,0 +1,17 @@
+{
+  "case": "teapot_pour",
+  "sup_source": "grid9",
+  "n_anchors": 9,
+  "n_scaffold_layers": 9,
+  "n_residual_primitives": 53,
+  "macro_only_all_obs_psnr": 18.054,
+  "hybrid_all_obs_psnr": 24.847,
+  "residual_gain_db": 6.79,
+  "coarse9_psnr": 24.847,
+  "refined_gaps_psnr": null,
+  "all_obs_iou": 0.936,
+  "mean_ghost_area_ratio": 0.00479,
+  "mean_active_paths": 44.6,
+  "horiz_21_peak_to_mean_jump": 1.46,
+  "train_seconds": 69.62
+}

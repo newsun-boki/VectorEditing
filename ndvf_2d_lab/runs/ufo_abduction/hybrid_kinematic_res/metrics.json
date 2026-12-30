@@ -1,0 +1,17 @@
+{
+  "case": "ufo_abduction",
+  "sup_source": "grid9",
+  "n_anchors": 9,
+  "n_scaffold_layers": 7,
+  "n_residual_primitives": 58,
+  "macro_only_all_obs_psnr": 18.744,
+  "hybrid_all_obs_psnr": 23.458,
+  "residual_gain_db": 4.71,
+  "coarse9_psnr": 23.458,
+  "refined_gaps_psnr": null,
+  "all_obs_iou": 0.9845,
+  "mean_ghost_area_ratio": 0.00146,
+  "mean_active_paths": 40.7,
+  "horiz_21_peak_to_mean_jump": 1.999,
+  "train_seconds": 77.35
+}

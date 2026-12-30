@@ -1,0 +1,18 @@
+{
+  "id": "cactus_bloom",
+  "anchor_psnr_9": 21.199,
+  "center_psnr": 25.471,
+  "per_cell_psnr": [
+    12.4,
+    12.25,
+    21.67,
+    26.07,
+    25.47,
+    25.98,
+    23.54,
+    21.3,
+    22.1
+  ],
+  "mean_shapes": 39.7,
+  "horiz_21_peak_to_mean_jump": 2.94
+}

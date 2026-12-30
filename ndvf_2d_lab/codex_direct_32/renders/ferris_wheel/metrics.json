@@ -1,0 +1,18 @@
+{
+  "id": "ferris_wheel",
+  "anchor_psnr_9": 17.971,
+  "center_psnr": 22.421,
+  "per_cell_psnr": [
+    18.95,
+    15.59,
+    18.47,
+    20.54,
+    22.42,
+    19.44,
+    12.06,
+    16.61,
+    17.65
+  ],
+  "mean_shapes": 54.0,
+  "horiz_21_peak_to_mean_jump": 1.06
+}
